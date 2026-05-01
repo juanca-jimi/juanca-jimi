@@ -27,3 +27,4 @@ Always open to collaborating on the right thing — especially mobile, audio, or
 
 - LinkedIn — [juanca-jimi](https://www.linkedin.com/in/juanca-jimi)
 - Email — jimenez37jc@gmail.com
+
