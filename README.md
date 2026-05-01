@@ -1,23 +1,10 @@
 ### Hi, I'm Juanca
 
-SDE 2 at AWS by day. After hours, a feral vibe coder shipping things I'd actually want to use.
+SDE 2 at AWS by day. After hours, a feral vibe coder shipping things I'd actually want to use. Also a quiet bet against subscription fatigue: if AI is making software cheaper to build, that should show up at checkout — not just on a quarterly earnings call.
+
+Currently shipping that bet as [**Metronome**](https://juanca-jimi.github.io/metronome/) — a sample-accurate metronome for iOS and Android, built to feel like a luxury instrument.
 
 USMC veteran. Based in Seattle.
-
----
-
-#### Currently building
-
-[**Metronome**](https://juanca-jimi.github.io/metronome/) — a sample-accurate metronome for iOS and Android, built to feel like a luxury instrument.
-
-Also a quiet bet against subscription fatigue: if AI is making software cheaper to build, that should show up at checkout — not just on a quarterly earnings call.
-
-#### How I work
-
-- Language-agnostic — picking up a new stack now feels more like changing accents than learning a language
-- Tight, deliberate UX over feature bloat
-- Real-time correctness: audio that doesn't drift, UI that doesn't stutter
-- Light *and* dark themes treated as first-class
 
 ---
 
