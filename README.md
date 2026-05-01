@@ -1,8 +1,8 @@
 ### Hi, I'm Juanca
 
-SDE 2 at AWS by day. USMC veteran. After hours, a feral vibe coder shipping things I'd actually want to use.
+SDE 2 at AWS by day. After hours, a feral vibe coder shipping things I'd actually want to use.
 
-Based in Seattle.
+USMC veteran. Based in Seattle.
 
 ---
 
@@ -27,4 +27,3 @@ Always open to collaborating on the right thing — especially mobile, audio, or
 
 - LinkedIn — [juanca-jimi](https://www.linkedin.com/in/juanca-jimi)
 - Email — jimenez37jc@gmail.com
-
